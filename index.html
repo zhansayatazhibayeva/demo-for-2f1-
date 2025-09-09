@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .upper-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #43281c;
+        color: #fbf2c0;
+      }
+      .upper-header img {
+        width: 50px;
+        height: 50px;
+        margin-right: 15px;
+      }
+      .container {
+        display: flex;
+        padding: 20px;
+        gap: 20px;
+        /* height: 300px; */
+      }
+      .left {
+        width: 50%;
+        background-color: antiquewhite;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px 20px;
+      }
+      .left .item {
+        padding-bottom: 10px;
+        border-bottom: 1px solid #43281c;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .left .item div {
+        display: flex;
+        flex-direction: column;
+      }
+      .item-inner-2 {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      .right {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+      }
+      .right-upper {
+        background-color: antiquewhite;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+      }
+      .right-bottom {
+        background-color: antiquewhite;
+        padding: 20px;
+        border-radius: 10px;
+        flex-grow: 3;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      input {
+        flex-grow: 1;
+        padding: 10px 10px;
+        border: 2px solid #43281c;
+        border-radius: 20px;
+        background-color: antiquewhite;
+      }
+      .mini-input {
+        width: 30%;
+      }
+      .info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+      }
+      .info-price {
+        width: 500px;
+        display: flex;
+        justify-content: space-between;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        background-color: #43281c;
+        color: #fbf2c0;
+        border-radius: 20px;
+        margin-top: 150px;
+      }
+      button{
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="upper-header">
+      <img src="coffee_masters_logo.png" alt="logo" />
+      <h1>Coffee Masters</h1>
+    </div>
+    <div class="container">
+      <div class="left">
+        <h2>ITEMS</h2>
+        <div class="item">
+          <div class="item-le">
+            <span>1x</span>
+            <div class="item-inner-2">
+              <span>Cappucino</span>
+              <span>Light Foam</span>
+            </div>
+          </div>
+          <span>$6.00</span>
+        </div>
+        <div class="item">
+          <span>1x</span>
+          <div class="item-inner-2">
+            <span>Cappucino</span>
+            <span>Light Foam</span>
+          </div>
+          <span>$6.00</span>
+        </div>
+        <div class="item">
+          <span>1x</span>
+          <div class="item-inner-2">
+            <span>Cappucino</span>
+            <span>Double Expresso Shot</span>
+            <span>Almond Milk</span>
+          </div>
+          <span>$6.00</span>
+        </div>
+      </div>
+      <div class="right">
+        <div class="right-upper">
+          <h2>Name</h2>
+          <input type="text" placeholder="write your name here" />
+        </div>
+        <div class="right-bottom">
+          <h2>Payment</h2>
+          <input type="text" placeholder="card-number" />
+          <input class="mini-input" type="number" placeholder="ccv" />
+        </div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="info-price">
+        <span>Subtotal</span>
+        <span>$19.27</span>
+      </div>
+      <div class="info-price">
+        <span>Tax</span>
+        <span>$19.27</span>
+      </div>
+      <div class="info-price">
+        <span>Total</span>
+        <span>$19.27</span>
+      </div>
+    </div>
+    <button>Place Order</button>
+  </body>
+</html>
